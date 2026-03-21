@@ -1,3 +1,7 @@
 Trabalhando com GITHUG
 
 Meu primeiro COMMIT
+
+Fazendo alterações no arquivo para commit.
+
+Segundo commit.
